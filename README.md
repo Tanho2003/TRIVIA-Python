@@ -1,7 +1,7 @@
 # Geography Trivia & Culture Game
 ### UIC CS 111 Final Project | Fall 2023
 
-**Developers:** Nhat Tan Ho & Ardash Patel  
+**Developers:** Tan Ho & Ardash Patel  
 **Target Platform:** Python 3 with Turtle Graphics
 
 ---
